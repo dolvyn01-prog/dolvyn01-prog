@@ -1,23 +1,34 @@
-# Hi, I'm a Roblox Game Developer 👋
+# Hi, I'm a Roblox Developer 👋
 
-I'm an aspiring game developer focused on building Roblox experiences using Luau.
+I'm interested in game development, programming, and building systems with Luau.
 
-### What I work with
+## What I'm working on
+
+- Developing Roblox gameplay systems.
+- Building reusable Luau modules and developer tools.
+- Improving code quality, testing, and documentation.
+
+## Featured Project
+
+### [Farm Merge Developer Toolkit](https://github.com/dolvyn01-prog/farm-merge-developer-toolkit)
+
+A standalone collection of reusable Luau utilities for Roblox developers.
+
+**Features:**
+- Tier progression utilities
+- Three-of-a-kind merge validation
+- Configuration validation
+- Compact number formatting
+- Tests and usage examples
+
+## Technologies
+
+- Luau
 - Roblox Studio
-- Luau scripting
-- Game systems and mechanics
-- Game economy and progression
-- Modular and reusable code
+- Git and GitHub
 
-### Featured Project
+## Current Goals
 
-**[Farm Merge Developer Toolkit](https://github.com/dolvyn01-prog/farm-merge-developer-toolkit)**
-
-A collection of reusable Luau utilities featuring tier progression, merge validation, configuration validation, and number formatting.
-
-### Current Focus
-- Improving my Roblox development skills
-- Building reusable development tools
-- Learning software engineering best practices
-
-Thanks for visiting my profile!
+- Improve my programming skills.
+- Build more reusable developer tools.
+- Create well-documented portfolio projects.
