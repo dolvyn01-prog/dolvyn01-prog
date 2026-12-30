@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm a Roblox Game Developer 👋
 
-<!--
-**dolvyn01-prog/dolvyn01-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring game developer focused on building Roblox experiences using Luau.
 
-Here are some ideas to get you started:
+### What I work with
+- Roblox Studio
+- Luau scripting
+- Game systems and mechanics
+- Game economy and progression
+- Modular and reusable code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Project
+
+**[Farm Merge Developer Toolkit](https://github.com/dolvyn01-prog/farm-merge-developer-toolkit)**
+
+A collection of reusable Luau utilities featuring tier progression, merge validation, configuration validation, and number formatting.
+
+### Current Focus
+- Improving my Roblox development skills
+- Building reusable development tools
+- Learning software engineering best practices
+
+Thanks for visiting my profile!
